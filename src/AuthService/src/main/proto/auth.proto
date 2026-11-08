@@ -1,0 +1,70 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "shopapi.authservice.grpc";
+option java_outer_classname = "AuthProto";
+
+import "google/protobuf/empty.proto";
+
+package auth;
+
+// Сервис авторизации
+service AuthGrpcService {
+
+  // Регистрация пользователя
+  rpc Register (RegisterRequest) returns (AuthResponse);
+
+  // Авторизация пользователя
+  rpc Authenticate (AuthenticateRequest) returns (AuthResponse);
+
+  // Проверка JWT
+  rpc ValidateToken (ValidateTokenRequest) returns (ValidateTokenResponse);
+
+  // Смена пароля
+  rpc ChangePassword (ChangePasswordRequest) returns (google.protobuf.Empty);
+
+  // Сброс пароля
+  rpc ResetPassword (ResetPasswordRequest) returns (google.protobuf.Empty);
+}
+
+// Данные для регистрации
+message RegisterRequest {
+  string email = 1;
+  string first_name = 2;
+  string surname = 3;
+  string phone = 4;
+  string password = 5;
+}
+
+// Данные для авторизации
+message AuthenticateRequest {
+  string email = 1;
+  string password = 2;
+}
+
+// Ответ с JWT
+message AuthResponse {
+  string token = 1;
+}
+
+// Проверка JWT
+message ValidateTokenRequest {
+  string token = 1;
+}
+
+message ValidateTokenResponse {
+  bool valid = 1;
+  string user_id = 2;
+}
+
+// Смена пароля
+message ChangePasswordRequest {
+  string user_id = 1;
+  string old_password = 2;
+  string new_password = 3;
+}
+
+// Сброс пароля
+message ResetPasswordRequest {
+  string email = 1;
+}
