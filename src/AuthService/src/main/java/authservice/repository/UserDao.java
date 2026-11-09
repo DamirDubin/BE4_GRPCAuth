@@ -1,9 +1,9 @@
-package shopapi.authservice.repository;
+package authservice.repository;
 
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.RowMapper;
 import org.springframework.stereotype.Repository;
-import shopapi.authservice.model.User;
+import authservice.model.User;
 
 import java.util.Optional;
 import java.util.UUID;

@@ -1,10 +1,10 @@
 
-package shopapi.authservice.grpc;
+package authservice.grpc;
 
 import io.grpc.stub.StreamObserver;
 import org.springframework.stereotype.Component;
-import shopapi.authservice.service.AuthService;
-import shopapi.authservice.service.JwtService;
+import authservice.service.AuthService;
+import authservice.service.JwtService;
 
 import java.util.UUID;
 

@@ -1,4 +1,4 @@
-package shopapi.authservice.grpc;
+package authservice.grpc;
 
 import io.grpc.Server;
 import io.grpc.ServerBuilder;

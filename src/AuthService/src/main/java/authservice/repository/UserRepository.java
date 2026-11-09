@@ -1,6 +1,6 @@
-package shopapi.authservice.repository;
+package authservice.repository;
 
-import shopapi.authservice.model.User;
+import authservice.model.User;
 
 import java.util.Optional;
 import java.util.UUID;

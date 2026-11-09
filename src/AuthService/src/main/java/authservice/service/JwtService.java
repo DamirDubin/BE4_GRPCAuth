@@ -1,5 +1,5 @@
 
-package shopapi.authservice.service;
+package authservice.service;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

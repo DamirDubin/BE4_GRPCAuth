@@ -1,9 +1,9 @@
-package shopapi.authservice.service;
+package authservice.service;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
-import shopapi.authservice.model.User;
-import shopapi.authservice.repository.UserRepository;
+import authservice.model.User;
+import authservice.repository.UserRepository;
 import java.security.SecureRandom;
 
 import java.util.UUID;

@@ -1,4 +1,4 @@
-package shopapi.authservice.model;
+package authservice.model;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
