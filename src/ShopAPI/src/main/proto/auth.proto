@@ -21,7 +21,7 @@ service AuthGrpcService {
   rpc ValidateToken (ValidateTokenRequest) returns (ValidateTokenResponse);
 
   // Смена пароля
-  rpc ChangePassword (ChangePasswordRequest) returns (Empty);
+  rpc ChangePassword (ChangePasswordRequest) returns (google.protobuf.Empty);
 
   // Сброс пароля
   rpc ResetPassword(ResetPasswordRequest)
@@ -69,5 +69,3 @@ message ChangePasswordRequest {
 message ResetPasswordRequest {
   string email = 1;
 }
-
-message Empty {}
